@@ -1,0 +1,11 @@
+Model Information:
+* title:	1979 Porsche 935
+* source:	https://sketchfab.com/3d-models/1979-porsche-935-d0170b3147a94dff9576c9315089e4fb
+* author:	OUTPISTON (https://sketchfab.com/outpiston)
+
+Model License:
+* license type:	CC-BY-NC-SA-4.0 (http://creativecommons.org/licenses/by-nc-sa/4.0/)
+* requirements:	Author must be credited. No commercial use. Modified versions must have the same license.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "1979 Porsche 935" (https://sketchfab.com/3d-models/1979-porsche-935-d0170b3147a94dff9576c9315089e4fb) by OUTPISTON (https://sketchfab.com/outpiston) licensed under CC-BY-NC-SA-4.0 (http://creativecommons.org/licenses/by-nc-sa/4.0/)

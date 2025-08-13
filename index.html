@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Car Drive Game</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="gameCanvas"></canvas>
+  <div id="ui">
+    <div>Speed: <span id="speed">0</span> m/s</div>
+    <div>Position: <span id="pos">0,0,0</span></div>
+    <button id="reset">Reset Car</button>
+  </div>
+  <div id="help">Controls: W/A/S/D or ↑/←/↓/→ — space to handbrake</div>
+
+<script type="importmap">
+{
+  "imports": {
+    "three": "https://cdn.jsdelivr.net/npm/three@0.179.1/build/three.module.js",
+    "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.179.1/examples/jsm/"
+  }
+}
+</script>
+  <script type="module" src="main.js"></script>
+</body>
+</html>
